@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.log
+models/best_model.pkl
+models/scaler.pkl
+static/images/*.png
+!static/images/screenshots/
+static/images/model_results.json
+dataset/flood_dataset.csv
+.env
+notebooks/.ipynb_checkpoints/
